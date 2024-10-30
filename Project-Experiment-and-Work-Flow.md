@@ -1,8 +1,8 @@
 Welcome to the Phishing-Detection wiki!
 
-Future Progression For Detection:
+# Future Progression For Detection:
 
-High-Level Approach to combining Tokenization and Feature Extraction:
+## High-Level Approach to combining Tokenization and Feature Extraction:
 
 * Extract URL features
 * Tokenize the URL text for input to the GRU model
