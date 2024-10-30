@@ -1,6 +1,6 @@
 Welcome to the Phishing-Detection wiki!
 
-# Future Progression For Detection:
+# Progression For URL Detection:
 1. Prepare and preprocess data.
 2. Train and validate the GRU model with combined input (features + tokenization).
 3. Develop a Flask API for real-time prediction.
